@@ -1,0 +1,15 @@
+rounded costs V,R 0.752 2.3999999999999995 uniform maintenance k 1.4822134387351782 limiting recovery k 1.666666666666667 deterrence limit 1.0799999999999998
+raw costs V,R 0.7537363332429747 2.4012469503930602 uniform maintenance k 1.4819361001258715 limiting recovery k 1.6658011785690097 deterrence limit 1.0805611276768772
+limited coverage costs V,R 0.479624 1.4882000000000002 uniform maintenance k 2.4030990365174922 limiting recovery k 2.6878107781212197 deterrence limit 0.6696900000000001
+gamma, step, n, k, d, V, R, unresolved: 0 0.1 50 1.8 0.522036 0 2500 0
+gamma, step, n, k, d, V, R, unresolved: 2 0.1 50 1.8 0.522036 165 1269 1066
+gamma, step, n, k, d, V, R, unresolved: 4 0.1 50 1.8 0.522036 312 929 1259
+perfect specificity costs V,R 0.4765 2.1824999999999997 uniform maintenance k 1.5430114440015434 limiting recovery k 1.832760595647194 deterrence limit 0.9821249999999999
+default costs V,R 0.9299999999999999 2.8499999999999996 uniform maintenance k 1.257861635220126 limiting recovery k 1.4035087719298247 deterrence limit 1.2825
+0 audits 1.2 2.4
+2 audits 0.4 3.2
+4 audits 0.1090909090909091 3.490909090909091
+10-paper p8 0.11106290672451194
+F threshold g4 9.635605430123404
+retained error fractions 0.038005393588984006 0.22597823270277273
+reviewer hours per author 18.0
