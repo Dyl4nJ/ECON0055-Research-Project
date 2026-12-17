@@ -1,0 +1,19 @@
+symbol,description,value,status,source_or_reason
+r,Private reward per paper,1,normalisation,Unit of private reward
+B,Value of a careful valid paper,1,normalisation,Unit of welfare
+m,Output ratio,2,assumption,Creates eight-paper pooling
+a_L,Careful output of low type,4,assumption,Equal type shares
+a_H,Careful output of high type,8,assumption,Equal type shares
+e_V,High-verification error probability,0.05,assumption,Alternative 0.20
+e_R,Low-verification error probability,0.25,assumption,Alternative 0.40
+d,Conditional detection,0.853,empirical proxy,https://doi.org/10.31234/osf.io/tcxaj
+f,Conditional false positive,0.029,empirical proxy,https://doi.org/10.31234/osf.io/tcxaj
+b,Private audit burden,0.05,assumption,Author time
+F,Penalty,10,assumption,Measured in publication rewards
+k,Audits per researcher,1.8,policy choice,Between pooling thresholds
+C,Institutional cost per audit,nonnegative,free parameter,Cancels in fixed-budget comparison
+q,Relative value of valid rushed output,"(0,1]",scenario,Quality sensitivity
+H,Harm per undetected error,0.5 or 1.35 or 5,scenario,Welfare comparison
+A,AI productivity multiplier,1 at baseline,scenario,Common output scaling
+eta,Capacity elasticity,0 or 0.5 or 1,scenario,Audit response to productivity
+gamma,Audit progressivity,0 or 2 or 4,policy choice,Alternative rules
